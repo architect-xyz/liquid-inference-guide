@@ -2,7 +2,7 @@
 
 The Vercel AI SDK (`ai`) calls models from TypeScript. Use the `@ai-sdk/openai-compatible` provider with the exchange as base URL.
 
-Source: derived from the Liquid Inference connection guide. A TypeScript canary exists upstream with `ai` 7.0.133 and `@ai-sdk/openai-compatible` 3.0.66. The authors of this repository did not re-run it.
+Source: derived from the Architect Inference connection guide. A TypeScript canary exists upstream with `ai` 7.0.133 and `@ai-sdk/openai-compatible` 3.0.66. The authors of this repository did not re-run it.
 
 ## Install and configure
 

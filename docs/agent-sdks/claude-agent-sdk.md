@@ -2,7 +2,7 @@
 
 The Claude Agent SDK is Claude Code as a Python or TypeScript library. A `query()` call starts the Claude Code CLI as a subprocess with the environment that you give it. To send the agent to the exchange, put the exchange origin, your key and a cost cap in that environment. Tools, hooks, subagents and sessions work as they do with Anthropic.
 
-Source: derived from the Liquid Inference connection guide for the Claude Agent SDK. A Python canary exists upstream; the TypeScript example has no canary. The authors of this repository did not re-run either example.
+Source: derived from the Architect Inference connection guide for the Claude Agent SDK. A Python canary exists upstream; the TypeScript example has no canary. The authors of this repository did not re-run either example.
 
 For direct Messages API calls, use the Anthropic SDK instead. See [OpenAI and Anthropic SDKs](../getting-started.md#send-a-request).
 

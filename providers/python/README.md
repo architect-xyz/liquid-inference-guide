@@ -1,6 +1,6 @@
 # Python provider reference
 
-`provider.py` serves one deployment, text, image, speech or video, through an OpenAI-compatible upstream. It is a single file by design: copy it, do not import from it. It is a verbatim copy of the file that Liquid Inference tests against a real router (version 0.2.0). The dependencies are in the `# /// script` header, which `uv` reads.
+`provider.py` serves one deployment, text, image, speech or video, through an OpenAI-compatible upstream. It is a single file by design: copy it, do not import from it. It is a verbatim copy of the file that Architect Inference tests against a real router (version 0.2.0). The dependencies are in the `# /// script` header, which `uv` reads.
 
 Requirements: Python 3.12 or later and [uv](https://docs.astral.sh/uv/). Your upstream must support streamed Chat Completions with `stream_options.include_usage` and return input and output token counts in the final usage object. If a stream stops early, the final usage can be absent and the reference reports failure.
 

@@ -1,6 +1,6 @@
 # LiteLLM
 
-Use LiteLLM's OpenAI-compatible route. Source: derived from the Liquid Inference connection guide; the upstream recipe is marked as not canaried. The authors of this repository did not re-run it.
+Use LiteLLM's OpenAI-compatible route. Source: derived from the Architect Inference connection guide; the upstream recipe is marked as not canaried. The authors of this repository did not re-run it.
 
 ```bash
 pip install litellm   # Python 3.10 or later

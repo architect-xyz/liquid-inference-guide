@@ -1,9 +1,9 @@
 ---
 name: liquid-models-market
-description: Discover models, offers, prices and market depth on Liquid Inference through the public market endpoints. Use when the user asks what models are available, what they cost, who quotes a model, or how deep a market is.
+description: Discover models, offers, prices and market depth on Architect Inference through the public market endpoints. Use when the user asks what models are available, what they cost, who quotes a model, or how deep a market is.
 ---
 
-# Liquid Inference models and market data
+# Architect Inference models and market data
 
 The public endpoints need no authentication and do not name providers.
 

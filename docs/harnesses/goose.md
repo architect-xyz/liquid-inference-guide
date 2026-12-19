@@ -2,7 +2,7 @@
 
 Goose is an agent for the terminal and desktop. This guide uses its custom OpenAI-compatible provider. One provider file holds the URL, model data and headers.
 
-Source: derived from the Liquid Inference connection guide for Goose; config keys were not re-run by the authors of this repo. The source states the setup is tested with Goose 1.53.0.
+Source: derived from the Architect Inference connection guide for Goose; config keys were not re-run by the authors of this repo. The source states the setup is tested with Goose 1.53.0.
 
 ## Prerequisites
 
@@ -29,7 +29,7 @@ Write `~/.config/goose/custom_providers/custom_liquid.json`. Create the director
 {
   "name": "custom_liquid",
   "engine": "openai",
-  "display_name": "Liquid Inference",
+  "display_name": "Architect Inference",
   "api_key_env": "LIQUID_API_KEY",
   "base_url": "https://router.inference.ai.exchange/v1/chat/completions",
   "models": [
@@ -61,9 +61,9 @@ The source uses the `--model`, `--no-profile` and `--with-builtin developer` opt
 goose configure
 ```
 
-Select Configure Providers, then Liquid Inference, then a model.
+Select Configure Providers, then Architect Inference, then a model.
 
-Goose Desktop uses the same provider directory. It does not inherit a terminal environment. Open Settings, Models, Configure providers, select Liquid Inference, and enter the key in the API Key field. Goose stores it in its keychain, or in `secrets.yaml` if the keychain is unavailable. Keep that file private.
+Goose Desktop uses the same provider directory. It does not inherit a terminal environment. Open Settings, Models, Configure providers, select Architect Inference, and enter the key in the API Key field. Goose stores it in its keychain, or in `secrets.yaml` if the keychain is unavailable. Keep that file private.
 
 ## Verify
 

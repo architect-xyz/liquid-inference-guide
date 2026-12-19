@@ -1,9 +1,9 @@
 ---
 name: liquid-agent-sdk
-description: Run the Claude Agent SDK, OpenAI Agents SDK or Vercel AI SDK against Liquid Inference with caps and correct settings, in Python or TypeScript. Use when the user is building their own agent and wants it to buy inference from the exchange.
+description: Run the Claude Agent SDK, OpenAI Agents SDK or Vercel AI SDK against Architect Inference with caps and correct settings, in Python or TypeScript. Use when the user is building their own agent and wants it to buy inference from the exchange.
 ---
 
-# Agent SDKs on Liquid Inference
+# Agent SDKs on Architect Inference
 
 Full examples: `docs/agent-sdks/` in `https://github.com/architect-xyz/liquid-inference-guide`. Key always from `LIQUID_API_KEY`.
 

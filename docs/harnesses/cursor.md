@@ -2,7 +2,7 @@
 
 Cursor is a code editor with a built-in AI assistant. This guide covers the editor. It does not cover Cursor CLI. The editor uses the OpenAI Chat Completions format and lets you replace the OpenAI base URL.
 
-Source: derived from the Liquid Inference connection guide for Cursor; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for Cursor; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 

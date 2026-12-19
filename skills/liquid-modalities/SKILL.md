@@ -1,9 +1,9 @@
 ---
 name: liquid-modalities
-description: Send images, audio, PDFs, embeddings and speech/image/video generation jobs through Liquid Inference. Use when the user needs attachments, vector embeddings, text-to-speech, image generation or video generation on the exchange.
+description: Send images, audio, PDFs, embeddings and speech/image/video generation jobs through Architect Inference. Use when the user needs attachments, vector embeddings, text-to-speech, image generation or video generation on the exchange.
 ---
 
-# Modalities on Liquid Inference
+# Modalities on Architect Inference
 
 This is the overview. For scripts that discover models and run a job, use `liquid-images`, `liquid-speech`, `liquid-video` or `liquid-embeddings`.
 

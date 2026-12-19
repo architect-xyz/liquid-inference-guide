@@ -1,9 +1,9 @@
 ---
 name: liquid-purchasing-rules
-description: Set price caps, model baskets, ranking strategy and limits on Liquid Inference requests using the `exchange` block, x-liquid-* headers, model suffixes and presets. Use when the user wants to cap spend, pick cheapest/fastest/smartest, restrict providers, or tag costs.
+description: Set price caps, model baskets, ranking strategy and limits on Architect Inference requests using the `exchange` block, x-liquid-* headers, model suffixes and presets. Use when the user wants to cap spend, pick cheapest/fastest/smartest, restrict providers, or tag costs.
 ---
 
-# Liquid Inference purchasing rules
+# Architect Inference purchasing rules
 
 An optional `exchange` object in the request body sets how the exchange buys. `model` names what it buys; `exchange` has models (`exchange.models`), strategy (`exchange.strategy`) and limits (every other field). An unchanged SDK can send it as `extra_body`.
 

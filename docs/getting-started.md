@@ -1,6 +1,6 @@
 # Getting started
 
-Liquid Inference is an auction exchange for inference. You send an ordinary OpenAI or Anthropic request. The exchange ranks the offers that quote your model, fixes a price cap before the first token, and charges for the tokens actually used.
+Architect Inference is an auction exchange for inference, from [Architect](https://architect.co). You send an ordinary OpenAI or Anthropic request. The exchange ranks the offers that quote your model, fixes a price cap before the first token, and charges for the tokens actually used.
 
 Every guide in this repository assumes the setup below.
 

@@ -2,7 +2,7 @@
 
 OpenHands runs an agent with local file and shell tools. Use the Python SDK in your application, or the CLI for a terminal session. Both send OpenAI-format requests.
 
-Source: derived from the Liquid Inference connection guide for OpenHands; config keys were not re-run by the authors of this repo. The source marks the SDK code block as a canary example. The source does not state a result.
+Source: derived from the Architect Inference connection guide for OpenHands; config keys were not re-run by the authors of this repo. The source marks the SDK code block as a canary example. The source does not state a result.
 
 ## Prerequisites
 

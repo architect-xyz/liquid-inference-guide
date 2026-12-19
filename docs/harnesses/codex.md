@@ -2,7 +2,7 @@
 
 Codex is OpenAI's terminal agent. It uses the OpenAI Responses API and reads providers from config files. You add the exchange as a provider in a Codex profile.
 
-Source: derived from the Liquid Inference connection guide for Codex; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for Codex; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 
@@ -35,7 +35,7 @@ suppress_unstable_features_warning = true
 api_key_model_discovery = true
 
 [model_providers.liquid]
-name = "Liquid Inference"
+name = "Architect Inference"
 base_url = "https://router.inference.ai.exchange/v1"
 env_key = "LIQUID_API_KEY"
 model_catalog_url = "https://router.inference.ai.exchange/v1/codex/models"
@@ -77,7 +77,7 @@ Codex sends no output limit. The exchange uses 32,768 tokens and lowers it to fi
 | --- | --- |
 | `Missing environment variable: LIQUID_API_KEY` | Export the key in this shell and start Codex again. |
 | `401 Unauthorized` | The key is wrong, revoked or expired. Check that it has the `spend` scope. |
-| `404 ... is not provided by Liquid Inference` | `model_not_found`. Pick a name from `/model` or `GET /v1/models`. |
+| `404 ... is not provided by Architect Inference` | `model_not_found`. Pick a name from `/model` or `GET /v1/models`. |
 | `402 Payment Required` | `insufficient_balance`. Add funds. |
 | `auto_requires_price_bound` | A router model with no cap. Keep the `http_headers` line. |
 | `unsupported_parameter` with `tools[...]` | Codex sent a hosted tool the exchange cannot run. Turn off the Codex feature that adds it. |

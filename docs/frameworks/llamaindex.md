@@ -1,6 +1,6 @@
 # LlamaIndex
 
-Use the OpenAI-like embedding class with the exchange as base URL. Source: derived from the Liquid Inference connection guide. The authors of this repository did not re-run the example.
+Use the OpenAI-like embedding class with the exchange as base URL. Source: derived from the Architect Inference connection guide. The authors of this repository did not re-run the example.
 
 ```bash
 pip install llama-index-embeddings-openai-like   # Python 3.9 or later

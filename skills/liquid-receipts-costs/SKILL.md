@@ -1,9 +1,9 @@
 ---
 name: liquid-receipts-costs
-description: Read Liquid Inference job receipts and explain what a request cost, which provider served it and why. Use when the user asks about charges, cap vs actual cost, a job id, spend by team, or wants to verify a client is routed through the exchange.
+description: Read Architect Inference job receipts and explain what a request cost, which provider served it and why. Use when the user asks about charges, cap vs actual cost, a job id, spend by team, or wants to verify a client is routed through the exchange.
 ---
 
-# Liquid Inference receipts and costs
+# Architect Inference receipts and costs
 
 Every settled job has an immutable receipt.
 

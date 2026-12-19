@@ -2,7 +2,7 @@
 
 Pi is a terminal coding agent. It uses the OpenAI Chat Completions format and has no setting for a custom base URL. Providers and their models must be in `~/.pi/agent/models.json`.
 
-Source: derived from the Liquid Inference connection guide for Pi; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for Pi; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 

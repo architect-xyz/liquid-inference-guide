@@ -3,7 +3,7 @@ name = "liquid-provider"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.91"
-description = "A reference provider agent for Liquid Inference, for one text, image, speech or video deployment"
+description = "A reference provider agent for Architect Inference, for one text, image, speech or video deployment"
 publish = false
 
 [workspace]

@@ -1,4 +1,4 @@
-# Liquid Inference provider reference (TypeScript)
+# Architect Inference provider reference (TypeScript)
 
 A small provider agent for one deployment: text, image, speech or video. It ports
 the behavior of the Python reference (`py/provider-reference`, version 0.2.0) to

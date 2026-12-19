@@ -1,9 +1,9 @@
 ---
 name: liquid-video
-description: Generates video from a text prompt through Liquid Inference's asynchronous videos endpoint (create, poll, download) and lists video models. Use when the user asks to make or render a video on the exchange.
+description: Generates video from a text prompt through Architect Inference's asynchronous videos endpoint (create, poll, download) and lists video models. Use when the user asks to make or render a video on the exchange.
 ---
 
-# Liquid Video
+# Video on Architect Inference
 
 `POST /v1/videos` accepts a job when a provider takes it, `GET /v1/videos/{id}` reports status, and `GET /v1/videos/{id}/content` returns the file. Priced per second requested, so the cap is known before the job starts. A render takes under a minute to several minutes.
 

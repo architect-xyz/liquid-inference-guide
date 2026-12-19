@@ -1,8 +1,8 @@
 # Hermes Agent
 
-Hermes Agent is a terminal agent from Nous Research. The source recommends the Liquid Inference plugin, which adds the exchange as a model provider. The plugin holds the exchange URL and the request headers. The key stays in the environment.
+Hermes Agent is a terminal agent from Nous Research. The source recommends the Architect Inference plugin, which adds the exchange as a model provider. The plugin holds the exchange URL and the request headers. The key stays in the environment.
 
-Source: derived from the Liquid Inference connection guide for Hermes Agent; config keys were not re-run by the authors of this repo. The source states the setup is tested with Hermes Agent 0.21.6.
+Source: derived from the Architect Inference connection guide for Hermes Agent; config keys were not re-run by the authors of this repo. The source states the setup is tested with Hermes Agent 0.21.6.
 
 ## Prerequisites
 

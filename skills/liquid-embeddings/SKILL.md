@@ -1,9 +1,9 @@
 ---
 name: liquid-embeddings
-description: Embeds text into vectors through Liquid Inference's OpenAI-compatible embeddings endpoint and lists embedding models. Use when the user needs vector embeddings for search, RAG, clustering or a vector store on the exchange.
+description: Embeds text into vectors through Architect Inference's OpenAI-compatible embeddings endpoint and lists embedding models. Use when the user needs vector embeddings for search, RAG, clustering or a vector store on the exchange.
 ---
 
-# Liquid Embeddings
+# Embeddings on Architect Inference
 
 `POST /v1/embeddings` has the OpenAI shape, so an unchanged OpenAI client works. Vectors come back in input order with an `index`. Only deployments registered to embed can win.
 
