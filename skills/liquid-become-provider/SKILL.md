@@ -1,9 +1,9 @@
 ---
 name: liquid-become-provider
-description: Sell inference on Liquid Inference as a provider. Covers registration, keys, the WebSocket quote session, the dispatch endpoint and usage reporting, with reference agents in Python, TypeScript and Rust. Use when the user wants to list a model, write a provider agent, or debug login_reject/quote_reject.
+description: Sell inference on Architect Inference as a provider. Covers registration, keys, the WebSocket quote session, the dispatch endpoint and usage reporting, with reference agents in Python, TypeScript and Rust. Use when the user wants to list a model, write a provider agent, or debug login_reject/quote_reject.
 ---
 
-# Becoming a Liquid Inference provider
+# Becoming an Architect Inference provider
 
 Reference docs and code: `https://github.com/architect-xyz/liquid-inference-guide` (`docs/providers/`, `providers/python`, `providers/typescript`, `providers/rust`). Read `docs/providers/wire-protocol.md` first.
 

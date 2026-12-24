@@ -2,7 +2,7 @@
 
 The GitHub Copilot CLI is GitHub's terminal agent. It can send model requests to a provider you choose. It reads the settings from environment variables, so they apply only to the shell that starts it.
 
-Source: derived from the Liquid Inference connection guide for GitHub Copilot CLI; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for GitHub Copilot CLI; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 

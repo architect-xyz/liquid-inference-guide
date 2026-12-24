@@ -1,7 +1,7 @@
 # Rust provider reference
 
-A small provider agent for Liquid Inference. It serves one deployment, text, image, speech or video, from
-any OpenAI-compatible upstream. It is a port of the Python reference
+A small provider agent for Architect Inference. It serves one deployment, text, image,
+speech or video, from any OpenAI-compatible upstream. It is a port of the Python reference
 (`providers/python`) and follows the same behavior.
 
 Status: the tests pass offline against a fake exchange and a fake upstream.

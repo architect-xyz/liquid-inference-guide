@@ -2,7 +2,7 @@
 
 Claude Code is Anthropic's terminal agent. It uses the Anthropic Messages format and reads its endpoint from environment variables.
 
-Source: derived from the Liquid Inference connection guide for Claude Code; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for Claude Code; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 

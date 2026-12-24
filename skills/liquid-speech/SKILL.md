@@ -1,9 +1,9 @@
 ---
 name: liquid-speech
-description: Synthesizes speech from text through Liquid Inference's OpenAI-compatible audio endpoint and lists speech models. Use when the user asks to turn text into audio, narrate, or do text-to-speech on the exchange.
+description: Synthesizes speech from text through Architect Inference's OpenAI-compatible audio endpoint and lists speech models. Use when the user asks to turn text into audio, narrate, or do text-to-speech on the exchange.
 ---
 
-# Liquid Speech
+# Speech on Architect Inference
 
 Generates audio with `POST /v1/audio/speech`. Priced per character of input (characters, not bytes), so the cap equals the charge. Maximum 4,096 characters. No streaming: the clip arrives complete.
 

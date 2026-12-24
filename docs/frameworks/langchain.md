@@ -1,6 +1,6 @@
 # LangChain
 
-Create the OpenAI chat model with the exchange as base URL. Source: derived from the Liquid Inference connection guide; an upstream canary covers the chat example. The authors of this repository did not re-run it.
+Create the OpenAI chat model with the exchange as base URL. Source: derived from the Architect Inference connection guide; an upstream canary covers the chat example. The authors of this repository did not re-run it.
 
 ```bash
 pip install langchain-openai   # Python 3.10 or later

@@ -1,6 +1,6 @@
 # Skills
 
-Agent skills for Liquid Inference. Each directory holds one `SKILL.md` with `name` and `description` frontmatter. An agent loads a skill when the task matches its description.
+Agent skills for [Architect Inference](https://architect.co/inference/). Each directory holds one `SKILL.md` with `name` and `description` frontmatter. An agent loads a skill when the task matches its description.
 
 | Skill | Use it to |
 | --- | --- |
@@ -9,7 +9,7 @@ Agent skills for Liquid Inference. Each directory holds one `SKILL.md` with `nam
 | [liquid-models-market](liquid-models-market/SKILL.md) | Read models, offers, prices and depth. |
 | [liquid-receipts-costs](liquid-receipts-costs/SKILL.md) | Read receipts, explain charges, attribute spend. |
 | [liquid-troubleshoot](liquid-troubleshoot/SKILL.md) | Diagnose error codes and harness symptoms. |
-| [install-liquid-harness](install-liquid-harness/SKILL.md) | Install the Liquid CLI and run a coding agent through it. |
+| [install-liquid-harness](install-liquid-harness/SKILL.md) | Install the Arc CLI and run a coding agent through it. |
 | [liquid-connect-harness](liquid-connect-harness/SKILL.md) | Configure a coding harness. |
 | [liquid-agent-sdk](liquid-agent-sdk/SKILL.md) | Run the Claude, OpenAI or Vercel agent SDKs on the exchange. |
 | [liquid-modalities](liquid-modalities/SKILL.md) | Overview of attachments, embeddings, images, speech, video. |
@@ -25,4 +25,4 @@ See [Install the skills](../README.md#install-the-skills) in the main README.
 
 ## Status
 
-Written from the Liquid Inference product docs. Not tested by loading them into an agent. The modality scripts' discovery commands ran against the live exchange; the commands that spend money were not run. Skills that link to guides use paths in this repository, so they work best when the agent can reach it.
+Written from the Architect Inference product docs. Not tested by loading them into an agent. The modality scripts' discovery commands ran against the live exchange; the commands that spend money were not run. Skills that link to guides use paths in this repository, so they work best when the agent can reach it.

@@ -1,6 +1,6 @@
 # Harness guides
 
-A harness is a coding agent or editor that you point at the Liquid Inference exchange with a key. The exchange auctions each request, fixes a price cap before the first token, and charges for the tokens used.
+A harness is a coding agent or editor that you point at the Architect Inference exchange with a key. The exchange auctions each request, fixes a price cap before the first token, and charges for the tokens used.
 
 Every guide uses these values:
 
@@ -13,7 +13,7 @@ Every guide uses these values:
 
 Never write the key into a config file. Each guide reads it from the environment.
 
-The guides are derived from the Liquid Inference connection guides. The authors of this repo did not re-run the config keys. Each guide says what its source states.
+The guides are derived from the Architect Inference connection guides. The authors of this repo did not re-run the config keys. Each guide says what its source states.
 
 ## Index
 
@@ -36,4 +36,4 @@ The guides are derived from the Liquid Inference connection guides. The authors 
 - The exchange reads the cap from the `x-liquid-cap-usd` header. If the worst-case charge of a request is above the cap, the exchange refuses the request.
 - Read the charge from the receipt, not from the harness cost display. The harness does not know the exchange charge.
 - The `X-Title` header names the client on the receipt.
-- The optional Liquid CLI (`liquid connect <harness>`) prints a setup with your model filled in. You do not need it.
+- The optional [Arc CLI](https://architect.co/inference/docs/cli) (`arc connect <harness>`) prints a setup with your model filled in. You do not need it.

@@ -1,9 +1,9 @@
 ---
 name: liquid-troubleshoot
-description: Diagnose Liquid Inference API errors (401, 402, 403, 404, no_eligible_offer, provider_failed, invalid_header, unsupported_parameter and more). Use when a request to the exchange fails or a harness/SDK pointed at it misbehaves.
+description: Diagnose Architect Inference API errors (401, 402, 403, 404, no_eligible_offer, provider_failed, invalid_header, unsupported_parameter and more). Use when a request to the exchange fails or a harness/SDK pointed at it misbehaves.
 ---
 
-# Troubleshooting Liquid Inference
+# Troubleshooting Architect Inference
 
 Match on `error.code`, not the message. The OpenAI-format body is:
 

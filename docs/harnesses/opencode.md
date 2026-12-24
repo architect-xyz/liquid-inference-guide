@@ -1,8 +1,8 @@
 # OpenCode
 
-OpenCode is a terminal agent that accepts custom providers. The Liquid Inference provider uses the OpenAI-compatible adapter and `POST /v1/chat/completions`.
+OpenCode is a terminal agent that accepts custom providers. The Architect Inference provider uses the OpenAI-compatible adapter and `POST /v1/chat/completions`.
 
-Source: derived from the Liquid Inference connection guide for OpenCode; config keys were not re-run by the authors of this repo.
+Source: derived from the Architect Inference connection guide for OpenCode; config keys were not re-run by the authors of this repo.
 
 ## Prerequisites
 
@@ -44,7 +44,7 @@ This script adds `liquid` to `~/.config/opencode/opencode.json`. It keeps your o
   "provider": {
     "liquid": {
       "npm": "@ai-sdk/openai-compatible",
-      "name": "Liquid Inference",
+      "name": "Architect Inference",
       "options": {
         "baseURL": "https://router.inference.ai.exchange/v1",
         "apiKey": "{env:LIQUID_API_KEY}",

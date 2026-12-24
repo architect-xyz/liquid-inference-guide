@@ -1,6 +1,6 @@
 # Provider wire protocol
 
-Condensed from the Liquid Inference provider docs. The OpenAPI document at `https://router.inference.ai.exchange/v1/openapi.json` names agent frames `ProviderMessage` and exchange frames `ExchangeMessage`. When this page and the OpenAPI document disagree, the OpenAPI document wins.
+Condensed from the Architect Inference provider docs. The OpenAPI document at `https://router.inference.ai.exchange/v1/openapi.json` names agent frames `ProviderMessage` and exchange frames `ExchangeMessage`. When this page and the OpenAPI document disagree, the OpenAPI document wins.
 
 Two channels carry a job:
 
@@ -172,4 +172,4 @@ The exchange settles on the `done` meters at the winning quote's rates, plus `fi
 
 ## Not covered here
 
-Image, speech and video dispatch, logprobs, reasoning blocks, prompt-cache breakpoints, attachments, payout onboarding and the `handover` procedure. Read the OpenAPI document and the Liquid Inference provider docs for those.
+Image, speech and video dispatch, logprobs, reasoning blocks, prompt-cache breakpoints, attachments, payout onboarding and the `handover` procedure. Read the OpenAPI document and the Architect Inference provider docs for those.

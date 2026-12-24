@@ -1,5 +1,5 @@
-//! A reference provider agent for one deployment (text, image, speech or video) of the Liquid Inference
-//! exchange.
+//! A reference provider agent for one deployment (text, image, speech or video) of the
+//! Architect Inference exchange.
 //!
 //! [`session`] keeps the WebSocket session and the quote. [`dispatch`] serves
 //! the awarded jobs over HTTP. [`protocol`] holds the wire types.

@@ -1,9 +1,9 @@
 ---
 name: liquid-images
-description: Generates images from text prompts through Liquid Inference's OpenAI-compatible images endpoint and discovers which image models and sizes are available. Use when the user asks to create or generate an image on the exchange.
+description: Generates images from text prompts through Architect Inference's OpenAI-compatible images endpoint and discovers which image models and sizes are available. Use when the user asks to create or generate an image on the exchange.
 ---
 
-# Liquid Images
+# Images on Architect Inference
 
 Generates images with `POST /v1/images/generations`. Priced per image, so the cap equals the charge. There is no streaming form. Image editing is not documented for the exchange, so this skill does not do it.
 

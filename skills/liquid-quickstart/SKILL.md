@@ -1,11 +1,11 @@
 ---
 name: liquid-quickstart
-description: Point any OpenAI- or Anthropic-compatible client at Liquid Inference and send a first request. Use when the user wants to start using Liquid Inference, asks for the base URL, key setup or a minimal curl/SDK example.
+description: Point any OpenAI- or Anthropic-compatible client at Architect Inference and send a first request. Use when the user wants to start using Architect Inference, asks for the base URL, key setup or a minimal curl/SDK example.
 ---
 
-# Liquid Inference quickstart
+# Architect Inference quickstart
 
-Liquid Inference is an auction exchange for LLM inference. An ordinary OpenAI or Anthropic request is ranked across providers' offers; the exchange fixes a price cap before the first token and charges for tokens actually used.
+Architect Inference is an auction exchange for LLM inference, from Architect. An ordinary OpenAI or Anthropic request is ranked across providers' offers; the exchange fixes a price cap before the first token and charges for tokens actually used.
 
 ## Steps
 

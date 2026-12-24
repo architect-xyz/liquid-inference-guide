@@ -2,7 +2,7 @@
 
 Cline has a CLI and a VS Code extension. Both have an "OpenAI Compatible" provider that uses Chat Completions.
 
-Source: derived from the Liquid Inference connection guide for Cline; config keys were not re-run by the authors of this repo. The source marks the CLI path as "CLI verified". That label does not apply to the VS Code extension. The source does not describe the verification.
+Source: derived from the Architect Inference connection guide for Cline; config keys were not re-run by the authors of this repo. The source marks the CLI path as "CLI verified". That label does not apply to the VS Code extension. The source does not describe the verification.
 
 ## Prerequisites
 

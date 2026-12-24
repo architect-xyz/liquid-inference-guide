@@ -1,9 +1,9 @@
 ---
 name: liquid-connect-harness
-description: Configure a coding agent harness (Claude Code, Codex, Cursor, Cline, OpenCode, Goose, Pi, OpenHands, Hermes Agent, Copilot CLI) to use Liquid Inference. Use when the user wants to run one of these tools on the exchange.
+description: Configure a coding agent harness (Claude Code, Codex, Cursor, Cline, OpenCode, Goose, Pi, OpenHands, Hermes Agent, Copilot CLI) to use Architect Inference. Use when the user wants to run one of these tools on the exchange.
 ---
 
-# Connect a coding harness to Liquid Inference
+# Connect a coding harness to Architect Inference
 
 Detailed per-harness guides live in `docs/harnesses/` of the liquid-inference-guide repository (`https://github.com/architect-xyz/liquid-inference-guide`). Read the one for the user's harness before editing config; the config keys change between releases.
 

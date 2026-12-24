@@ -2,7 +2,7 @@
 
 The OpenAI Agents SDK runs an agent loop in your Python or TypeScript application. It sends each model request to the exchange through the Responses API.
 
-Source: derived from the Liquid Inference connection guide. A Python canary exists upstream; the TypeScript example has no canary. The authors of this repository did not re-run either example.
+Source: derived from the Architect Inference connection guide. A Python canary exists upstream; the TypeScript example has no canary. The authors of this repository did not re-run either example.
 
 ## Before you start
 
